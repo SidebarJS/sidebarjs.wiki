@@ -1,5 +1,4 @@
-## How can i setup SidebarJS?
-#### Download files
+### Download files
 Download and save all files
 ```ssh
 $ npm install sidebarjs --save
@@ -20,7 +19,7 @@ Insert _sidebarjs.min.css_ and _sidebarjs.min.js_ in your index.html.
 </body>
 ```
 
-#### Create SidebarJS element
+### Create SidebarJS element
 Write **[sidebarjs]** attribute inside a tag (div, aside, or whatever you want).
 ```html
 <div sidebarjs>
@@ -33,19 +32,19 @@ Write **[sidebarjs]** attribute inside a tag (div, aside, or whatever you want).
 </div>
 ```
 
-#### Trigger button
+### Trigger button
 Do you need a trigger button for open/close SidebarJS? Just put **[sidebarjs-toggle]** attribute inside a tag and it's done!
 ```html
 <div sidebarjs-toggle>Open/Close</div>
 ```
 
-#### Init
+### Init
 When you have files, [sidebarjs] and [sidebarjs-toggle] you can init your SidebarJS Module like:
 ```js
 var sidebarjs = new SidebarJS()
 ```
 
-#### Full file example
+### Full file example
 ```html
 <head>
 
