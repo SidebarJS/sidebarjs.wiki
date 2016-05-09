@@ -21,7 +21,7 @@ Insert _sidebarjs.min.css_ and _sidebarjs.min.js_ in your index.html.
 ```
 
 #### Create SidebarJS element
-Write [sidebarjs] attribute inside a tag (div, aside, or whatever you want).
+Write **[sidebarjs]** attribute inside a tag (div, aside, or whatever you want).
 ```html
 <div sidebarjs>
   <div>Title</div>
@@ -34,7 +34,7 @@ Write [sidebarjs] attribute inside a tag (div, aside, or whatever you want).
 ```
 
 #### Trigger button
-Do you need a trigger button for open/close SidebarJS? Just put [sidebarjs-toggle] attribute inside a tag and it's done!
+Do you need a trigger button for open/close SidebarJS? Just put **[sidebarjs-toggle]** attribute inside a tag and it's done!
 ```html
 <div sidebarjs-toggle>Open/Close</div>
 ```
